@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    background: black;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: rotate 3s linear infinite paused;
+}
+
+#time {
+    color: white;
+    font-size: 28px;
+}
+
+.btns button {
+    padding: 10px 20px;
+    margin: 15px;
+    border: none;
+    color: black;
+    background: cyan;
+    cursor: pointer;
+    font-size: 16px;
+}
+#laps {
+    width: 400px;          /* Increase or decrease as you like */
+    max-height: 200px;     /* optional: stops vertical overflow */
+    overflow-y: auto;      /* vertical scroll only */
+    overflow-x: hidden;    /* ❗ removes horizontal scroll bar */
+    padding: 10px;
+    margin-top: 20px;
+    color: white;
+    list-style: none;
+    word-wrap: break-word; /* forces text to stay within width */
+    font-size: 16px;
+}
+
+#laps li {
+    background: rgba(0, 255, 255, 0.1);
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-left: 4px solid cyan;
+    border-radius: 6px;
+}
